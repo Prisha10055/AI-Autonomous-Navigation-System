@@ -27,7 +27,8 @@ This project simulates an autonomous robot navigating from a start point to a go
 - System finds optimal path
 
 ## 📸 Output
-(Add screenshots here)
+<img width="1920" height="1080" alt="Screenshot (3)" src="https://github.com/user-attachments/assets/7ffa0f8b-f0a6-403f-b8d1-3d8c846e53fe" />
+
 
 ## 🔥 Future Improvements
 - Robot animation
